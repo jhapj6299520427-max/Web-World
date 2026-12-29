@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Web World | Website Development Agency</title>
+
+<meta name="description" content="Web World creates professional, modern and responsive websites for businesses.">
+
+<style>
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0615;
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    background: #160d27;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #b78aff;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b78aff;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #9b5cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7935d9;
+    transform: translateY(-3px);
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background:
+    radial-gradient(circle at top, #482078, transparent 60%),
+    linear-gradient(135deg, #160d27, #08040f);
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #c49aff;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+/* SECTION STYLING */
+
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 35px;
+    color: #c49aff;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.9;
+    color: #ddd;
+}
+
+.about h3 {
+    color: #c49aff;
+    margin-top: 20px;
+}
+
+/* SERVICES SECTION */
+
+.services {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #1c1230;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #49316b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #b78aff;
+}
+
+.card h3 {
+    color: #c49aff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.project {
+    background: linear-gradient(145deg, #24143d, #160d27);
+    padding: 35px 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #49316b;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+    border-color: #b78aff;
+}
+
+.project h3 {
+    color: #c49aff;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    background: #160d27;
+}
+
+.contact p {
+    margin: 17px 0;
+    color: #ddd;
+}
+
+.contact a:not(.btn) {
+    color: #c49aff;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #08040f;
+    color: #aaa;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        Web World
+    </div>
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#services">Services</a>
+
+        <a href="#portfolio">Portfolio</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+    <h1>
+        We Build <span>Digital Experiences</span>
+    </h1>
+
+    <p>
+        Turning Businesses Into Digital Experiences.
+
+        We create modern, professional and responsive
+        websites that help businesses grow online.
+    </p>
+
+    <a href="#contact" class="btn">
+        Get Your Website
+    </a>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        About Us
+    </h2>
+
+    <div class="about">
+
+        <p>
+
+            Welcome to Web World!
+
+            We are a website development business
+            focused on helping companies and businesses
+            establish their online presence.
+
+            Our goal is to create beautiful, professional
+            and user-friendly websites that represent
+            your brand and help you reach more customers.
+
+        </p>
+
+        <h3>
+            Founder: Prince Jha
+        </h3>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES SECTION -->
+
+<section id="services">
+
+    <h2 class="section-title">
+        Our Services
+    </h2>
+
+    <div class="services">
+
+
+        <div class="card">
+
+            <h3>Business Websites</h3>
+
+            <p>
+                Professional websites for companies,
+                startups and businesses.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>E-commerce Websites</h3>
+
+            <p>
+                Online stores to showcase products
+                and help businesses sell online.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Portfolio Websites</h3>
+
+            <p>
+                Personal and professional
+                portfolio websites.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Landing Pages</h3>
+
+            <p>
+                Attractive landing pages to
+                promote products and services.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Educational Websites</h3>
+
+            <p>
+                Websites for schools, coaching
+                centres and educational institutes.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Responsive Websites</h3>
+
+            <p>
+                Websites that work smoothly
+                on mobile, tablet and desktop.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- PORTFOLIO SECTION -->
+
+<section id="portfolio">
+
+    <h2 class="section-title">
+        Our Portfolio
+    </h2>
+
+    <p style="text-align:center; color:#ddd; margin-bottom:35px;">
+
+        Explore some of our sample website concepts.
+
+    </p>
+
+    <div class="portfolio">
+
+
+        <div class="project">
+
+            <h3>Business Website</h3>
+
+            <p>
+                Modern business website concept.
+            </p>
+
+            <a href="#contact" class="btn">
+                Build Similar
+            </a>
+
+        </div>
+
+
+        <div class="project">
+
+            <h3>Online Store</h3>
+
+            <p>
+                E-commerce website concept.
+            </p>
+
+            <a href="#contact" class="btn">
+                Build Similar
+            </a>
+
+        </div>
+
+
+        <div class="project">
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+                Professional portfolio concept.
+            </p>
+
+            <a href="#contact" class="btn">
+                Build Similar
+            </a>
+
+        </div>
+
+
+        <div class="project">
+
+            <h3>Educational Website</h3>
+
+            <p>
+                School and coaching website concept.
+            </p>
+
+            <a href="#contact" class="btn">
+                Build Similar
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">
+        Let's Work Together
+    </h2>
+
+    <p>
+        Have a business? Let's build your website!
+    </p>
+
+    <p>
+        Founder: Prince Jha
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:6299520427">
+            6299520427
+        </a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:8292016972">
+            8292016972
+        </a>
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:jhap70335@gmail.com">
+            jhap70335@gmail.com
+        </a>
+    </p>
+
+    <a
+    href="https://wa.me/916299520427?text=Hello%20Web%20World"
+    class="btn"
+    target="_blank">
+
+        Contact on WhatsApp
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Web World.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Designed by Prince Jha
+    </p>
+
+</footer>
+
+
+</body>
+</html>
